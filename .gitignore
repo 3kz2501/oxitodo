@@ -1,0 +1,4 @@
+/target
+**/*.rs.bk
+Cargo.lock  # ライブラリの場合
+# Cargo.lock をコミットする場合はコメントアウト（バイナリの場合推奨）
